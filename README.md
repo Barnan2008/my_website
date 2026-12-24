@@ -1,11 +1,37 @@
-<div align="center">
+# Barnan Mandal — Developer Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal software engineering portfolio website built with **React**, **TypeScript**, **Tailwind CSS**, and **Vite**.
 
-  <h1>Built with AI Studio</h2>
+## Running Locally in VS Code
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+> **Note about `bun.lock`:** `bun.lock` is an automatically generated dependency lockfile (not executable code), so do not run `bun.lock` directly. Run the project from the root folder using the terminal commands below.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Option 1: Using Node.js & npm (Standard)
 
-</div>
+1. Install [Node.js](https://nodejs.org/) (v20 or newer).
+2. Open a terminal in the project root folder and install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open `http://localhost:3000` in your browser.
+
+### Option 2: Using Bun
+
+1. Install [Bun](https://bun.sh/).
+2. Run in the project root folder:
+   ```bash
+   bun install
+   bun run dev
+   ```
+3. Open `http://localhost:3000` in your browser.
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
