@@ -22,7 +22,6 @@ import {
   type PortfolioBackupPayload,
 } from './components/PortfolioCustomizerModal';
 import { ResumePreviewModal } from './components/ResumePreviewModal';
-import { PortfolioAssistantDrawer } from './components/PortfolioAssistantDrawer';
 import { Footer } from './components/Footer';
 import { NotFoundView } from './components/NotFoundView';
 import { PointerEffect } from './components/PointerEffect';
@@ -246,18 +245,12 @@ export default function App() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.92 }}
             transition={{ duration: 0.18 }}
-            className="fixed bottom-[76px] right-5 z-40 inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#0D1322]/90 hover:bg-blue-600/90 border border-white/[0.14] hover:border-blue-400/60 text-slate-200 hover:text-white shadow-[0_12px_28px_-8px_rgba(0,0,0,0.85)] backdrop-blur-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+            className="fixed bottom-5 right-5 z-40 inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#0D1322]/90 hover:bg-blue-600/90 border border-white/[0.14] hover:border-blue-400/60 text-slate-200 hover:text-white shadow-[0_12px_28px_-8px_rgba(0,0,0,0.85)] backdrop-blur-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
           >
             <ArrowUp className="w-4 h-4" aria-hidden="true" />
           </motion.button>
         )}
       </AnimatePresence>
-
-      <PortfolioAssistantDrawer
-        data={data}
-        onPreviewResume={openResumePreview}
-        onSelectProject={(proj) => setSelectedProject(proj)}
-      />
 
       <ProjectModal
         project={selectedProject}
